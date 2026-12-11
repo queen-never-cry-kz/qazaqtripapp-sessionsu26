@@ -1,0 +1,26 @@
+<resources>
+
+    <string name="app_name">QazaqTrip</string>
+
+    <string name="welcome">
+        Қазақстанды бірге ашайық!
+    </string>
+
+    <string name="subtitle">
+        Жаңа жерлер. Жаңа әсерлер.
+    </string>
+
+    <string name="search_hint">
+        Қайда саяхаттағыңыз келеді?
+    </string>
+
+    <string name="popular_places">Танымал бағыттар</string>
+    <string name="home">Басты</string>
+    <string name="trips">Саяхаттар</string>
+    <string name="favorites">Таңдаулы</string>
+    <string name="profile">Профиль</string>
+    <string name="explore">Саяхатты бастау</string>
+    <string name="details">Толығырақ</string>
+    <string name="create_trip">Жаңа саяхат құру</string>
+
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="0.6875"
+      android:scaleY="0.6875"
+      android:translateX="16.875"
+      android:translateY="16.1875">
+
+      <!-- Геолокация белгісі -->
+
+      <path
+          android:fillColor="#D4A853"
+          android:pathData="M54,19
+              C37,19 24,32 24,49
+              C24,69 54,91 54,91
+              C54,91 84,69 84,49
+              C84,32 71,19 54,19 Z" />
+
+      <!-- Ішкі жасыл шеңбер -->
+
+      <path
+          android:fillColor="#145C46"
+          android:pathData="M54,26
+              A23,23 0,1 0,54 72
+              A23,23 0,1 0,54 26 Z" />
+
+      <!-- Күн -->
+
+      <path
+          android:fillColor="#D4A853"
+          android:pathData="M65,34
+              A5,5 0,1 0,65 44
+              A5,5 0,1 0,65 34 Z" />
+
+      <!-- Таулар -->
+
+      <path
+          android:fillColor="#FFFFFF"
+          android:pathData="M34,59
+              L47,39
+              L58,54
+              L65,46
+              L74,59 Z" />
+
+      <!-- Тау шыңындағы қар -->
+
+      <path
+          android:fillColor="#DCEEE5"
+          android:pathData="M47,39
+              L40,50
+              L47,47
+              L53,49 Z" />
+
+      <!-- Саяхат бағыты -->
+
+      <path
+          android:fillColor="#00000000"
+          android:strokeColor="#D4A853"
+          android:strokeWidth="2.5"
+          android:strokeLineCap="round"
+          android:pathData="M42,65
+              C42,61 64,66 64,61" />
+
+  </group>
+</vector>
