@@ -155,14 +155,14 @@
                     android:textSize="20sp"
                     android:textStyle="bold" />
 
-                <TextView
+                <ListView
+                    android:id="@+id/featuresList"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:lineSpacingExtra="8dp"
-                    android:text="01. Туристік орындар каталогы\n02. Іздеу және таңдаулылар\n03. Саяхаттарды жоспарлау\n04. Саяхат бюджетін есептеу\n05. Дайындық тізімі (Checklist)\n06. Саяхат статистикасы\n07. Қараңғы режим (Dark Mode)\n08. Планшеттерді қолдау\n09. Карта және ақпаратпен бөлісу"
-                    android:textColor="@color/text_primary"
-                    android:textSize="15sp" />
+                    android:divider="@color/border"
+                    android:dividerHeight="1dp"
+                    android:scrollbars="none" />
 
             </LinearLayout>
 

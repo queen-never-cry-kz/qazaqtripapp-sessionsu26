@@ -42,7 +42,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
         setupExploreButton()
 
-        if (isTwoPane) {
+        if (isTwoPane && childFragmentManager.findFragmentById(R.id.detailContainer) == null) {
 
             val restoredPlace =
                 PlaceRepository.places.find {
@@ -55,7 +55,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
             if (firstPlace != null) {
 
-                showPlace(firstPlace)
+                showPlace(firstPlace, rememberPrevious = false)
             }
         }
     }
@@ -125,27 +125,26 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         }
     }
 
-    private fun showPlace(place: Place) {
-
-        selectedPlaceId = place.id
-
+    private fun showPlace(place: Place, rememberPrevious: Boolean = true) {
         if (isTwoPane) {
+            val manager = childFragmentManager
+            if (manager.isStateSaved) return
+            val tag = "place_${place.id}"
+            val current = manager.findFragmentById(R.id.detailContainer)
+            if (current?.tag == tag) return
 
-            childFragmentManager
-                .beginTransaction()
+            val transaction = manager.beginTransaction()
                 .setReorderingAllowed(true)
-                .replace(
-                    R.id.detailContainer,
-                    PlaceDetailFragment.newInstance(
-                        place.id
-                    )
-                )
-                .commit()
+                .replace(R.id.detailContainer, PlaceDetailFragment.newInstance(place.id), tag)
 
+            if (rememberPrevious && current != null) {
+                transaction.addToBackStack(tag)
+            }
+            transaction.commit()
         } else {
-
             openDetailActivity(place)
         }
+        selectedPlaceId = place.id
     }
 
     private fun openDetailActivity(place: Place) {
@@ -179,7 +178,8 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
         outState.putInt(
             "selected_place_id",
-            selectedPlaceId
+            childFragmentManager.findFragmentById(R.id.detailContainer)
+                ?.tag?.removePrefix("place_")?.toIntOrNull() ?: selectedPlaceId
         )
 
         super.onSaveInstanceState(outState)

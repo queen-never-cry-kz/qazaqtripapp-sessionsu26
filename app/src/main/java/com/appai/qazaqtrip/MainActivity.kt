@@ -42,7 +42,12 @@ class MainActivity : AppCompatActivity() {
         }
 
         if (savedInstanceState == null) {
-            openFragment(HomeFragment())
+            val home = HomeFragment()
+            supportFragmentManager.beginTransaction()
+                .setReorderingAllowed(true)
+                .add(R.id.fragmentContainer, home)
+                .setPrimaryNavigationFragment(home)
+                .commit()
         }
 
         binding.bottomNavigation.setOnItemSelectedListener { item ->
@@ -77,7 +82,9 @@ class MainActivity : AppCompatActivity() {
     private fun openFragment(fragment: Fragment) {
 
         supportFragmentManager.beginTransaction()
+            .setReorderingAllowed(true)
             .replace(R.id.fragmentContainer, fragment)
+            .setPrimaryNavigationFragment(fragment)
             .commit()
     }
 }
