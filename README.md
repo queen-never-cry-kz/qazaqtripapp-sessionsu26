@@ -373,19 +373,57 @@ QazaqTrip/
 
 ## Скриншоттар
 
-Қосымшаның негізгі экрандарының скриншоттары келесі кезеңде осы бөлімге орналастырылады.
+### Қарсы алу және басты экран
 
-- Welcome Screen
-- Onboarding
-- Home Screen
-- Place Details
-- Trip Planner
-- Favorites
-- Checklist
-- Profile
-- Dark Mode
-- About App
-- Tablet Master-Detail
+<div align="center">
+
+| Welcome Screen | Onboarding | Басты бет |
+| :---: | :---: | :---: |
+| <img src="screenshots/welcome.jpg" width="250"> | <img src="screenshots/onboarding.jpg" width="250"> | <img src="screenshots/home.jpg" width="250"> |
+
+</div>
+
+### Туристік орындар және саяхат жоспарлау
+
+<div align="center">
+
+| Туристік орын | Саяхат құру | Саяхаттар |
+| :---: | :---: | :---: |
+| <img src="screenshots/details.jpg" width="250"> | <img src="screenshots/create_trip.jpg" width="250"> | <img src="screenshots/trips.jpg" width="250"> |
+
+</div>
+
+### Таңдаулылар, дайындық тізімі және статистика
+
+<div align="center">
+
+| Таңдаулылар | Checklist | Профиль |
+| :---: | :---: | :---: |
+| <img src="screenshots/favorites.jpg" width="250"> | <img src="screenshots/checklist.jpg" width="250"> | <img src="screenshots/profile.jpg" width="250"> |
+
+</div>
+
+### Қосымша интерфейстер
+
+<div align="center">
+
+| Dark Mode | Қосымша туралы | Толық басты бет |
+| :---: | :---: | :---: |
+| <img src="screenshots/dark_mode.jpg" width="250"> | <img src="screenshots/about.jpg" width="250"> | <img src="screenshots/home_full.jpg" width="250"> |
+
+</div>
+
+### Планшетке арналған Master-Detail интерфейсі
+
+Планшеттерде туристік орындар тізімі мен таңдалған орын туралы толық ақпарат бір экранда көрсетіледі.
+
+<div align="center">
+
+<img src="screenshots/tablet.png" width="850" alt="QazaqTrip Tablet Master-Detail">
+
+**QazaqTrip — Tablet Interface**
+
+</div>
 
 ---
 
