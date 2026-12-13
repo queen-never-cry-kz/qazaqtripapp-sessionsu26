@@ -65,15 +65,26 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         placeAdapter = PlaceAdapter(
             PlaceRepository.places
         ) { place ->
-
             showPlace(place)
         }
 
-        binding.placesRecyclerView.layoutManager =
-            LinearLayoutManager(requireContext())
+        binding.placesRecyclerView.apply {
 
-        binding.placesRecyclerView.adapter =
-            placeAdapter
+            layoutManager = LinearLayoutManager(requireContext())
+
+            setHasFixedSize(false)
+
+            adapter = placeAdapter
+
+            if (!isTwoPane) {
+
+                isNestedScrollingEnabled = false
+
+                post {
+                    requestLayout()
+                }
+            }
+        }
     }
 
     private fun setupSearch() {
